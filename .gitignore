@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build and cache
+.next/
+.expo/
+dist/
+build/
+web-build/
+
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Firebase private keys
+*service-account*.json
+serviceAccountKey.json
+
+# Logs
+*.log
